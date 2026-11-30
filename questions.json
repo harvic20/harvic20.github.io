@@ -1,71 +1,72 @@
 {
-  "week": 13,
-  "theme": "You absolute #INSERT TYPICAL BRITISH INSULT HERE#!!!!! (PG ONLY)",
+  "week": 14,
+  "theme": "Mainstream traditional Christmas carols",
   "questions": [
     {
-      "clue": "Tight Nut",
+      "clue": "Childhood Classic",
       "answers": [
-        "Spanner"
+        "Away in a manger"
       ]
     },
     {
-      "clue": "Soaked Microfibre",
+      "clue": "Traitors Unwelcome",
       "answers": [
-        "Wet Wipe",
-        "wetwipe",
-        "Wet Wipes"
+        "O come all ye faithful"
       ]
     },
     {
-      "clue": "Measuring Table",
+      "clue": "Garden Greenery",
       "answers": [
-        "Spoon"
+        "The Holly and the Ivy",
+        "Holly and ivy"
       ]
     },
     {
-      "clue": "Hot Ice cream",
+      "clue": "Doorbell Happily",
       "answers": [
-        "Melt"
+        "Ding dong merrily on high",
+        "ding dong merrily"
       ]
     },
     {
-      "clue": "Where Is",
+      "clue": "364 Altogether",
       "answers": [
-        "Wally",
-        "Wallie"
+        "The twelve days of Christmas",
+        "the 12 days of Christmas",
+        "twelve days of Christmas",
+        "12 days of Christmas"
       ]
     },
     {
-      "clue": "Whacky Banger",
+      "clue": "Listen Reordered",
       "answers": [
-        "Silly Sausage",
-        "silly Sausages"
+        "Silent night"
       ]
     },
     {
-      "clue": "Mah-na x38",
+      "clue": "Listen Halo",
       "answers": [
-        "Muppet"
+        "Hark the herald angels sing",
+        "hark the herald"
       ]
     },
     {
-      "clue": "Paracetamol Secure",
+      "clue": "Great Monarch",
       "answers": [
-        "Pillock",
-        "pollock"
+        "Good king Wenceslas"
       ]
     },
     {
-      "clue": "4x13 +2 (THE ANSWERS NOT 54)",
+      "clue": "Kings Opener",
       "answers": [
-        "Clown",
-        "Joker"
+        "Once in royal David’s city",
+        "once on royal"
       ]
     },
     {
-      "clue": "Pantene Clean",
+      "clue": "Pudding Accompaniment",
       "answers": [
-        "Watermelon"
+        "We wish you a merry Christmas"
       ]
     }
   ]
