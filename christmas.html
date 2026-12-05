@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ClueOnTueMKIV | Santa's Christmas Special</title>
+  <title>CluesOnTuesMKV | Santa's Christmas Special</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -495,6 +495,136 @@ input[type="text"]{font-size:18px!important;letter-spacing:.4px}
 .rocket-skip:hover{opacity:1!important}
 /* On short or narrow phone screens, keep the entire animation within the viewport. */
 @media(max-width:600px){.rocket-modal{padding:7px}.rocket-stage-shell{width:min(96vw,86vh);width:min(96vw,86dvh)}}
+
+/* --- MKV holly-board upgrade --- */
+body .container{
+  position:relative;
+  overflow:hidden;
+  border-radius:28px!important;
+  border:4px solid transparent!important;
+  background:
+    linear-gradient(155deg,rgba(10,44,36,.96),rgba(8,34,30,.95)) padding-box,
+    repeating-linear-gradient(135deg,#fff0d4 0 12px,#bd2638 12px 24px,#fff0d4 24px 36px,#26835e 36px 48px) border-box!important;
+  box-shadow:0 0 0 3px #f5d9a6,0 0 0 8px #0e221c,0 22px 80px #0009, inset 0 0 0 1px #fbefcf!important;
+}
+body .container::before{
+  content:'';
+  position:absolute;
+  inset:12px;
+  border-radius:22px;
+  background:
+    linear-gradient(145deg,rgba(14,57,43,.84),rgba(8,30,26,.92)),
+    url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27220%27%20height%3D%27220%27%20viewBox%3D%270%200%20220%20220%27%3E%0A%3Crect%20width%3D%27220%27%20height%3D%27220%27%20fill%3D%27none%27/%3E%0A%3Cg%20opacity%3D%27.96%27%3E%0A%3Cg%20transform%3D%27translate%2814%2014%29%27%3E%0A%3Cpath%20d%3D%27M24%20186%20C53%20146%2072%20112%2091%2056%27%20stroke%3D%27%236aa98b%27%20stroke-width%3D%273%27%20stroke-linecap%3D%27round%27/%3E%0A%3Cpath%20d%3D%27M97%2018%20C103%2030%20111%2041%20120%2049%27%20stroke%3D%27%236aa98b%27%20stroke-width%3D%273%27%20stroke-linecap%3D%27round%27/%3E%0A%3Cpath%20d%3D%27M80%2070%20L59%2056%20L71%2046%20L48%2035%20L70%2029%20L61%2010%20L83%2020%20L96%200%20L106%2022%20L130%2014%20L118%2034%20L142%2040%20L120%2048%20L133%2067%20L110%2062%20Z%27%20fill%3D%27%23205f44%27%20stroke%3D%27%230e3929%27%20stroke-width%3D%272%27/%3E%0A%3Cpath%20d%3D%27M60%20112%20L39%2095%20L52%2085%20L29%2074%20L50%2068%20L43%2048%20L63%2058%20L76%2039%20L86%2061%20L109%2052%20L98%2074%20L122%2079%20L101%2087%20L114%20106%20L92%20101%20Z%27%20fill%3D%27%232b7a58%27%20stroke%3D%27%230e3929%27%20stroke-width%3D%272%27/%3E%0A%3Cpath%20d%3D%27M45%20157%20L24%20141%20L35%20132%20L13%20121%20L34%20115%20L27%2096%20L48%20105%20L61%2088%20L71%20109%20L94%20101%20L82%20121%20L105%20126%20L84%20134%20L96%20153%20L74%20148%20Z%27%20fill%3D%27%23266c4e%27%20stroke%3D%27%230e3929%27%20stroke-width%3D%272%27/%3E%0A%3Cg%20fill%3D%27%23d83c4a%27%20stroke%3D%27%238e2433%27%20stroke-width%3D%272%27%3E%0A%3Ccircle%20cx%3D%2795%27%20cy%3D%2776%27%20r%3D%278%27/%3E%3Ccircle%20cx%3D%27109%27%20cy%3D%2780%27%20r%3D%278%27/%3E%3Ccircle%20cx%3D%27100%27%20cy%3D%2793%27%20r%3D%278%27/%3E%0A%3Ccircle%20cx%3D%2774%27%20cy%3D%27118%27%20r%3D%278%27/%3E%3Ccircle%20cx%3D%2786%27%20cy%3D%27122%27%20r%3D%278%27/%3E%3Ccircle%20cx%3D%2778%27%20cy%3D%27135%27%20r%3D%278%27/%3E%0A%3Ccircle%20cx%3D%2757%27%20cy%3D%27162%27%20r%3D%278%27/%3E%3Ccircle%20cx%3D%2770%27%20cy%3D%27166%27%20r%3D%278%27/%3E%3Ccircle%20cx%3D%2761%27%20cy%3D%27179%27%20r%3D%278%27/%3E%0A%3C/g%3E%0A%3Cg%20fill%3D%27%23ffd6da%27%3E%3Ccircle%20cx%3D%2792%27%20cy%3D%2773%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%27106%27%20cy%3D%2777%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%2797%27%20cy%3D%2790%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%2771%27%20cy%3D%27115%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%2783%27%20cy%3D%27119%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%2754%27%20cy%3D%27159%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%2767%27%20cy%3D%27163%27%20r%3D%272%27/%3E%3C/g%3E%0A%3C/g%3E%0A%3Cg%20transform%3D%27translate%28124%2024%29%20scale%28.92%29%20rotate%288%2050%2080%29%27%3E%0A%3Cpath%20d%3D%27M12%20172%20C29%20138%2043%20108%2057%2060%27%20stroke%3D%27%236aa98b%27%20stroke-width%3D%273%27%20stroke-linecap%3D%27round%27/%3E%0A%3Cpath%20d%3D%27M59%2032%20C71%2046%2083%2060%2098%2070%27%20stroke%3D%27%236aa98b%27%20stroke-width%3D%273%27%20stroke-linecap%3D%27round%27/%3E%0A%3Cpath%20d%3D%27M44%2070%20L23%2054%20L34%2045%20L13%2035%20L32%2030%20L25%2012%20L43%2020%20L55%202%20L64%2022%20L84%2015%20L74%2034%20L95%2039%20L77%2048%20L89%2065%20L69%2060%20Z%27%20fill%3D%27%23205f44%27%20stroke%3D%27%230e3929%27%20stroke-width%3D%272%27/%3E%0A%3Cpath%20d%3D%27M35%20112%20L14%2096%20L25%2087%20L4%2077%20L24%2072%20L17%2053%20L36%2061%20L48%2043%20L57%2063%20L78%2056%20L67%2075%20L89%2081%20L70%2089%20L82%20106%20L61%20101%20Z%27%20fill%3D%27%232b7a58%27%20stroke%3D%27%230e3929%27%20stroke-width%3D%272%27/%3E%0A%3Cpath%20d%3D%27M26%20154%20L5%20138%20L16%20129%20L-5%20119%20L15%20113%20L8%2094%20L27%20102%20L39%2084%20L48%20104%20L69%2097%20L58%20116%20L80%20121%20L60%20129%20L73%20146%20L52%20141%20Z%27%20fill%3D%27%23266c4e%27%20stroke%3D%27%230e3929%27%20stroke-width%3D%272%27/%3E%0A%3Cg%20fill%3D%27%23d83c4a%27%20stroke%3D%27%238e2433%27%20stroke-width%3D%272%27%3E%0A%3Ccircle%20cx%3D%2758%27%20cy%3D%2778%27%20r%3D%278%27/%3E%3Ccircle%20cx%3D%2772%27%20cy%3D%2782%27%20r%3D%278%27/%3E%3Ccircle%20cx%3D%2763%27%20cy%3D%2795%27%20r%3D%278%27/%3E%0A%3Ccircle%20cx%3D%2750%27%20cy%3D%27120%27%20r%3D%278%27/%3E%3Ccircle%20cx%3D%2763%27%20cy%3D%27124%27%20r%3D%278%27/%3E%3Ccircle%20cx%3D%2754%27%20cy%3D%27137%27%20r%3D%278%27/%3E%0A%3Ccircle%20cx%3D%2739%27%20cy%3D%27162%27%20r%3D%278%27/%3E%3Ccircle%20cx%3D%2752%27%20cy%3D%27166%27%20r%3D%278%27/%3E%3Ccircle%20cx%3D%2743%27%20cy%3D%27179%27%20r%3D%278%27/%3E%0A%3C/g%3E%0A%3Cg%20fill%3D%27%23ffd6da%27%3E%3Ccircle%20cx%3D%2755%27%20cy%3D%2775%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%2769%27%20cy%3D%2779%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%2760%27%20cy%3D%2792%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%2747%27%20cy%3D%27117%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%2760%27%20cy%3D%27121%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%2736%27%20cy%3D%27159%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%2749%27%20cy%3D%27163%27%20r%3D%272%27/%3E%3C/g%3E%0A%3C/g%3E%0A%3C/g%3E%0A%3C/svg%3E") center/240px 240px repeat;
+  box-shadow:inset 0 0 0 2px rgba(255,245,210,.15), inset 0 0 50px rgba(255,255,255,.03);
+  z-index:0;
+}
+body .container::after{
+  content:'';
+  position:absolute;
+  inset:12px;
+  border-radius:22px;
+  background:
+    radial-gradient(circle at 12% 16%, rgba(255,255,255,.12), transparent 18%),
+    radial-gradient(circle at 88% 14%, rgba(255,255,255,.10), transparent 16%),
+    linear-gradient(180deg,rgba(255,255,255,.06),transparent 25%);
+  z-index:0;
+  pointer-events:none;
+}
+body .container > *{position:relative;z-index:1}
+body .container img{position:relative;z-index:2;filter:drop-shadow(0 7px 16px rgba(0,0,0,.4))}
+body .question, body .mission-intro, body .cot-progress{
+  position:relative;
+  background:linear-gradient(140deg,rgba(22,80,62,.82),rgba(10,53,47,.88))!important;
+  border:1px solid rgba(223,196,132,.55)!important;
+  box-shadow:0 0 0 1px rgba(255,255,255,.08) inset, 0 10px 30px rgba(0,0,0,.18)!important;
+  backdrop-filter:blur(1px);
+}
+body .question{border-radius:14px!important;overflow:hidden}
+body .question::before{
+  content:'';
+  position:absolute;
+  inset:0 auto 0 0;
+  width:8px;
+  background:linear-gradient(180deg,#ffd073,#d94757);
+  box-shadow:2px 0 0 rgba(255,255,255,.12);
+}
+body .question::after{
+  right:12px!important;
+  top:12px!important;
+  font-size:18px!important;
+  filter:drop-shadow(0 0 6px rgba(255,223,150,.35));
+}
+body .mission-intro{
+  background:linear-gradient(145deg,rgba(136,40,61,.88),rgba(89,23,40,.9))!important;
+  border:2px solid #e0b86d!important;
+  box-shadow:0 0 0 2px rgba(255,255,255,.08) inset,0 10px 30px rgba(0,0,0,.2)!important;
+}
+body .mission-intro h2{color:#ffe7a3!important;text-shadow:2px 2px 0 #662334}
+body #themeTitle{color:#ffe3a0!important;text-shadow:3px 3px 0 #6f2437,0 0 15px rgba(255,215,120,.14)!important;letter-spacing:.04em}
+body .cot-fallback-title{text-shadow:3px 3px 0 #6a1f36,0 0 12px rgba(255,232,168,.18)}
+body input[type="text"]{
+  background:linear-gradient(180deg,rgba(5,38,35,.92),rgba(4,31,30,.97))!important;
+  border:2px solid #63ae94!important;
+  color:#f5fff5!important;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.06), 0 0 0 1px rgba(0,0,0,.15);
+}
+body input[type="text"]:focus{border-color:#ffe297!important;box-shadow:0 0 0 2px rgba(255,226,151,.18),0 0 16px rgba(255,226,151,.14)!important}
+body #quizForm button[type=submit]{letter-spacing:.08em!important}
+
+/* More Christmassy results screen */
+body .popup{padding-top:116px!important;overflow:hidden!important}
+body .popup::before{
+  content:'';
+  position:absolute;
+  left:16px;right:16px;top:16px;height:70px;
+  border-radius:16px;
+  background:
+    radial-gradient(circle at 12% 35%, rgba(255,255,255,.16), transparent 18%),
+    linear-gradient(145deg,#8c2238,#5a1527);
+  border:2px solid #f0cc88;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.08),0 10px 24px rgba(0,0,0,.18);
+}
+body .popup::after{
+  content:'';
+  position:absolute;
+  left:28px;right:28px;top:72px;height:12px;
+  background:repeating-radial-gradient(circle at 0 50%, #ff4c63 0 5px, transparent 6px 22px),
+             repeating-radial-gradient(circle at 11px 50%, #ffcc54 0 5px, transparent 6px 22px),
+             repeating-radial-gradient(circle at 22px 50%, #60e99e 0 5px, transparent 6px 22px),
+             repeating-radial-gradient(circle at 33px 50%, #63c9ff 0 5px, transparent 6px 22px),
+             linear-gradient(#24392e,#24392e);
+  border-radius:999px;
+  opacity:.95;
+}
+.popup-festive-banner{
+  position:absolute;top:38px;left:34px;right:34px;z-index:2;
+  text-align:center;font-size:13px;line-height:1.3;letter-spacing:.12em;
+  color:#ffebba;text-shadow:2px 2px 0 #5b1a28;font-family:'Press Start 2P','Pixelify Sans',monospace;
+}
+.popup-subtitle{margin:-4px auto 10px;color:#fcebc3!important;max-width:240px;font-size:12px;line-height:1.55}
+.rocket-score-label{margin:-2px 0 8px;color:#ffde93!important;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+body #scoreText{font-size:34px!important;color:#fff8dc!important;text-shadow:3px 3px 0 #7e2938,0 0 14px rgba(255,230,145,.15);margin:0 0 6px}
+.answers-heading{margin:12px 0 8px;color:#ffe29b;text-align:center;text-shadow:2px 2px 0 #5d2032}
+body #correctAnswers{
+  margin-top:12px!important;
+  padding:12px 12px 10px;
+  border-radius:13px;
+  background:linear-gradient(180deg,rgba(255,247,221,.08),rgba(255,255,255,.03));
+  border:1px solid rgba(241,199,117,.45);
+}
+body #copyConfirm{color:#ffe09b!important}
+body .close-btn{min-width:0}
+body .tile{box-shadow:0 0 0 1px rgba(255,255,255,.12) inset,0 3px 0 rgba(0,0,0,.16)!important}
+body .green{background:linear-gradient(180deg,#54df7b,#1ea84e)!important}
+body .red{background:linear-gradient(180deg,#ff7b86,#d63d56)!important}
+body .yellow{background:linear-gradient(180deg,#ffe58d,#e2b638)!important}
+
+@media(max-width:600px){
+  body .container::before,body .container::after{inset:10px}
+  body .popup{padding-top:122px!important}
+  .popup-festive-banner{left:24px;right:24px;font-size:11px}
+}
+
 </style>
 <!-- CHRISTMAS EDITION V3: Santa's North Pole -->
 <style id="cot-christmas-style">
@@ -642,18 +772,18 @@ body .container{background:linear-gradient(155deg,#193c32 0%,#0b302a 38%,#112d30
 
 
 
-    <div class="cot-fallback-title">&#127876; Merry Quizmas! &#127876;<small>CHRISTMAS EDITION</small></div>
+    <div class="cot-fallback-title">&#127876; Merry Quizmas! &#127876;<small>CLUESONTUESMKV CHRISTMAS EDITION</small></div>
     <form id="quizForm">
       <h2 id="themeTitle" style="text-align:center; color:#0a4dbf; margin-bottom:20px;"></h2>
       <section class="mission-intro" aria-label="How to play">
-        <h2>&#127877; SANTA&#8217;S CHRISTMAS MISSION</h2>
+        <h2>&#127877; SANTA&#8217;S CHRISTMAS MISSION &#127876;</h2>
         <p>Use the <strong>two words</strong> in each clue to guess the correct answer related to the theme. Every correct answer helps Santa fuel your Christmas rocket and sends you further into space!</p>
         <p class="mission-small">10 clues &#8226; 10 possible destinations &#8226; Santa is counting on you!</p>
       </section>
 
     <div id="questionsContainer"></div>
 
-      <button type="submit">Submit Answers</button>
+      <button type="submit">&#127873; SUBMIT ANSWERS</button>
     </form>
   </div>
 <div id="confettiContainer"></div>
@@ -698,10 +828,14 @@ body .container{background:linear-gradient(155deg,#193c32 0%,#0b302a 38%,#112d30
         </div>
       </div>
       <div class="popup">
-      <h2>Your Score</h2>
+      <div class="popup-festive-banner">&#127877; SANTA'S FESTIVE SCOREBOARD &#127876;</div>
+      <div class="popup-garland" aria-hidden="true"></div>
+      <h2>Christmas Score</h2>
+      <p class="popup-subtitle">North Pole results are in. Let's see how far your rocket flew.</p>
       <p id="scoreText"></p>
+      <p id="rocketScoreLabel" class="rocket-score-label"></p>
        <p id="rocketLevelDescription" style="font-size:0.9rem;color:#164d96"></p>
-       <button class="rocket-launch-btn" type="button" onclick="launchScoreRocket()">&#8635; REPLAY SCORE VIDEO</button>
+       <button class="rocket-launch-btn" type="button" onclick="launchScoreRocket()">&#128640; REPLAY CHRISTMAS ROCKET</button>
 
       <div class="tiles" id="tiles"></div>
       <div id="correctAnswers" style="margin-top:8px; text-align:left;"></div>
@@ -717,11 +851,11 @@ body .container{background:linear-gradient(155deg,#193c32 0%,#0b302a 38%,#112d30
 </div>
 
 
-      <button class="close-btn" onclick="openVAR()">VAR</button>
-<button class="close-btn" onclick="shareResult()">Share Result</button>
-<button class="close-btn" onclick="closePopup()">Close</button>
+      <button class="close-btn" onclick="openVAR()">&#127876; VAR</button>
+<button class="close-btn" onclick="shareResult()">&#127873; SHARE RESULT</button>
+<button class="close-btn" onclick="closePopup()">&#10052;&#65039; CLOSE</button>
 <p id="copyConfirm" style="display:none; margin-top:6px; color:#0a4dbf; font-weight:bold;">
-  Copied to clipboard!
+  &#127873; Christmas result copied!
 </p>
 
 
@@ -857,7 +991,7 @@ fetch("questions.json")
   .then(data => {
 
     document.getElementById("themeTitle").innerText =
-      `ClueOnTueMKIV #${data.week} \u2014 ${data.theme}`;
+      `CluesOnTuesMKV #${data.week} \u2014 ${data.theme}`;
 
     const questions = data.questions;
     // Build questions
@@ -886,7 +1020,7 @@ fetch("questions.json")
   quizSubmitted = true; // \u2b50 First time only
       const submitButton = document.querySelector("#quizForm button[type='submit']");
 if (submitButton) {
-  submitButton.innerText = "View Score";
+  submitButton.innerText = "ð VIEW SCORE";
 }
 
        console.log("test");
@@ -972,7 +1106,7 @@ results.forEach((correct, index) => {
 
 
 const answersBox = document.getElementById("correctAnswers");
-answersBox.innerHTML = "<h3>Correct Answers:</h3>";
+answersBox.innerHTML = `<h3 class="answers-heading">&#127876; Santa's answer book &#127876;</h3>`;
 
 results.forEach((correct, index) => {
   const parts = questions[index].clue.split(" ");
