@@ -541,32 +541,9 @@ body .question, body .mission-intro, body .cot-progress{
   backdrop-filter:blur(1px);
 }
 body .question{border-radius:14px!important;overflow:hidden;padding-left:28px!important}
-body .question::before{
-  content:'';
-  position:absolute;
-  left:12px;
-  top:50%;
-  transform:translateY(-50%);
-  width:16px;
-  height:16px;
-  border-radius:50%;
-  background:radial-gradient(circle at 35% 30%, #fff9dd 0 14%, #ffd76f 15%, #ff5c70 62%, #c73449 100%);
-  border:2px solid rgba(255,248,220,.85);
-  box-shadow:0 0 0 3px rgba(255,219,120,.12), 0 0 12px rgba(255,96,120,.45), 0 0 26px rgba(255,213,105,.28);
-  filter:drop-shadow(0 0 6px rgba(255,229,139,.22));
-}
+
 body .question p{position:relative}
-body .question p::before{
-  content:'';
-  position:absolute;
-  left:-20px;
-  top:50%;
-  transform:translateY(-50%);
-  width:8px;
-  height:2px;
-  background:#35564c;
-  box-shadow:0 0 0 1px rgba(255,255,255,.06);
-}
+
 body .question::after{
   right:12px!important;
   top:12px!important;
@@ -668,8 +645,8 @@ body .mission-intro p{color:#fff1df!important}body .mission-intro .mission-small
 body .question{position:relative;background:linear-gradient(115deg,#205346,#133a35)!important;border:1px solid #538875!important;border-left:none!important;border-radius:10px!important;padding:15px 16px 15px 38px!important;margin:0 0 13px!important;box-shadow:0 3px 0 #082720!important}
 body .question:nth-child(even){background:linear-gradient(115deg,#1b4840,#153832)!important}
 body .question p{color:#fff5dc!important;padding-right:25px;overflow-wrap:anywhere}
-body .question::before{content:'';position:absolute;left:12px;top:50%;transform:translateY(-50%);width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 30%, #fff9dd 0 14%, #ffd76f 15%, #ff5c70 62%, #c73449 100%);border:2px solid rgba(255,248,220,.88);box-shadow:0 0 0 3px rgba(255,219,120,.12),0 0 12px rgba(255,96,120,.45),0 0 26px rgba(255,213,105,.28);}
-body .question p::before{content:'';position:absolute;left:-20px;top:50%;transform:translateY(-50%);width:8px;height:2px;background:#35564c;box-shadow:0 0 0 1px rgba(255,255,255,.06);}
+
+
 body .question::after{content:'\01f381';position:absolute;right:13px;top:10px;color:#eacb81;font-size:19px;text-shadow:0 0 10px #ffc45b80;pointer-events:none}
 body input[type=text]{background:#092824!important;border:2px solid #568d79!important;color:#fff5dc!important;box-sizing:border-box;width:100%!important;border-radius:7px!important;caret-color:#ffdb83}
 body input[type=text]:focus{border-color:#ffdb83!important;box-shadow:0 0 0 3px #ffdb8333,0 0 16px #ffdb8322!important;outline:none;transform:none!important}
@@ -768,6 +745,38 @@ body .container{background:linear-gradient(155deg,#193c32 0%,#0b302a 38%,#112d30
 })();
 
 </script>
+
+<style id="cot-neon-question-strips">
+/* Full-height LED edge strips: five colours, no repeat within four cards. */
+body #questionsContainer .question {
+  --edge-led:#ff4d65;
+  position:relative;
+  overflow:hidden;
+  border-left:1px solid var(--edge-led)!important;
+  padding-left:19px!important;
+}
+body #questionsContainer .question:nth-child(5n+1){--edge-led:#ff4d65;--edge-rgb:255,77,101}
+body #questionsContainer .question:nth-child(5n+2){--edge-led:#ffd15a;--edge-rgb:255,209,90}
+body #questionsContainer .question:nth-child(5n+3){--edge-led:#56efa1;--edge-rgb:86,239,161}
+body #questionsContainer .question:nth-child(5n+4){--edge-led:#59caff;--edge-rgb:89,202,255}
+body #questionsContainer .question:nth-child(5n+5){--edge-led:#ec83ff;--edge-rgb:236,131,255}
+body #questionsContainer .question::before {
+  content:'';
+  position:absolute;
+  top:0; bottom:0; left:0;
+  width:10px; height:auto;
+  transform:none;
+  border:0;
+  border-radius:9px 0 0 9px;
+  background:var(--edge-led);
+  box-shadow:inset 2px 0 3px #ffffffa0,
+             0 0 7px var(--edge-led),
+             4px 0 14px rgba(var(--edge-rgb),.64),
+             5px 0 25px rgba(var(--edge-rgb),.24);
+  pointer-events:none;
+}
+@media(max-width:600px){body #questionsContainer .question{padding-left:16px!important}}
+</style>
 </head>
 
 <body>
