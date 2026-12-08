@@ -1,72 +1,75 @@
 {
   "week": 14,
-  "theme": "Mainstream traditional Christmas carols",
+  "theme": "🎄ITS CHRISTMAS!!!! 🎄",
   "questions": [
     {
-      "clue": "Childhood Classic",
+      "clue": "Green Who",
       "answers": [
-        "Away in a manger"
+        "The Grinch",
+        "Grinch"
       ]
     },
     {
-      "clue": "Traitors Unwelcome",
+      "clue": "Sheep Sweet",
       "answers": [
-        "O come all ye faithful"
+        "Bah Humbug",
+        "Scrooge",
+        "Ebenezer Scrooge",
+        "Christmas Carol",
+        "A Christmas Carol",
+        ""
       ]
     },
     {
-      "clue": "Garden Greenery",
+      "clue": "Wallace Jacob’s",
       "answers": [
-        "The Holly and the Ivy",
-        "Holly and ivy"
+        "Christmas Crackers",
+        "Crackers"
       ]
     },
     {
-      "clue": "Doorbell Happily",
+      "clue": "Mistetoe Tinse",
       "answers": [
-        "Ding dong merrily on high",
-        "ding dong merrily"
+        "Noël",
+        "Noel",
+        "Nowell",
+        "Noelle Noëlle"
       ]
     },
     {
-      "clue": "364 Altogether",
+      "clue": "Arrow Love",
       "answers": [
-        "The twelve days of Christmas",
-        "the 12 days of Christmas",
-        "twelve days of Christmas",
-        "12 days of Christmas"
+        "Cupid"
       ]
     },
     {
-      "clue": "Listen Reordered",
+      "clue": "Cottage Shepards",
       "answers": [
-        "Silent night"
+        "Mince Pie"
       ]
     },
     {
-      "clue": "Listen Halo",
+      "clue": "Poo Seed",
       "answers": [
-        "Hark the herald angels sing",
-        "hark the herald"
+        "Mistletoe"
       ]
     },
     {
-      "clue": "Great Monarch",
+      "clue": "OXO Alfred",
       "answers": [
-        "Good king Wenceslas"
+        "Stocking"
       ]
     },
     {
-      "clue": "Kings Opener",
+      "clue": "Bernadette’s 1⭐️",
       "answers": [
-        "Once in royal David’s city",
-        "once in royal"
+        "Nativity"
       ]
     },
     {
-      "clue": "Pudding Accompaniment",
+      "clue": "John-Lewis Duct",
       "answers": [
-        "We wish you a merry Christmas"
+        "Advent"
       ]
     }
   ]
