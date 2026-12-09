@@ -1,4 +1,5 @@
-<!DOCTYPE html>
+
+!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -1181,7 +1182,7 @@ function openVAR() {
     overlay.style.display = "none";
   }
 }
-function shareResult() {
+async function shareResult() {
   const scoreText = document.getElementById("scoreText").innerText;
   const tiles = document.querySelectorAll(".tile");
 
@@ -1193,11 +1194,22 @@ function shareResult() {
   });
 
   const heightReached = rocketNames[getRocketLevel()];
-  const shareText =
+  const gameUrl = "https://harvic20.github.io/christmas.html";
+  const resultText =
     `I got ${scoreText}\n` +
     `${emojiGrid}\n` +
-    `MISSION STATUS: ${heightReached}\n` +
-    `https://harvic20.github.io/Christmas.html`;
+    `MISSION STATUS: ${heightReached}`;
+
+  if (typeof navigator.share === "function") {
+    try {
+      await navigator.share({ title: "Clues on Tues", text: resultText, url: gameUrl });
+      return;
+    } catch (error) {
+      if (error.name === "AbortError") return;
+    }
+  }
+
+  const shareText = `${resultText}\n${gameUrl}`;
 
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(shareText)
