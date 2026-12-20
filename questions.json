@@ -1,75 +1,73 @@
 {
-  "week": 14,
-  "theme": "🎄ITS CHRISTMAS!!!! 🎄",
+  "week": 15,
+  "theme": "Christmas food and drinks!!!!",
   "questions": [
     {
-      "clue": "Green Who",
+      "clue": "Cozy Pink",
       "answers": [
-        "The Grinch",
-        "Grinch"
+        "Pigs in Blankets",
+        "Pig in Blanket"
       ]
     },
     {
-      "clue": "Sheep Sweet",
+      "clue": "EU Wind",
       "answers": [
-        "Bah Humbug",
-        "Scrooge",
-        "Ebenezer Scrooge",
-        "Christmas Carol",
-        "A Christmas Carol",
-        ""
+        "Brussel Sprouts",
+        "Brussels Sprouts",
+        "Brussel sprout"
       ]
     },
     {
-      "clue": "Wallace Jacob’s",
+      "clue": "Knashers Bird",
       "answers": [
-        "Christmas Crackers",
-        "Crackers"
+        "Turkey"
       ]
     },
     {
-      "clue": "Mistetoe Tinse",
+      "clue": "Ship Left",
       "answers": [
-        "Noël",
-        "Noel",
-        "Nowell",
-        "Noelle Noëlle"
+        "Port"
       ]
     },
     {
-      "clue": "Arrow Love",
+      "clue": "Shingles Evacuant",
       "answers": [
-        "Cupid"
+        "Gravlax"
       ]
     },
     {
-      "clue": "Cottage Shepards",
+      "clue": "You-Will x**7 = 34",
       "answers": [
-        "Mince Pie"
+        "Yule log",
+        "Yule"
       ]
     },
     {
-      "clue": "Poo Seed",
+      "clue": "Pickled 272,642",
       "answers": [
-        "Mistletoe"
+        "Gingerbread House",
+        "Gingerbread",
+        "Ginger House",
+        "Gingerbread Home"
       ]
     },
     {
-      "clue": "OXO Alfred",
+      "clue": "Gammon Cat",
       "answers": [
-        "Stocking"
+        "Hamper"
       ]
     },
     {
-      "clue": "Bernadette’s 1⭐️",
+      "clue": "+0 Scissors",
       "answers": [
-        "Nativity"
+        "Parsnips",
+        "Parsnip"
       ]
     },
     {
-      "clue": "John-Lewis Duct",
+      "clue": "Phantom 12.5%",
       "answers": [
-        "Advent"
+        "Mulled Wine"
       ]
     }
   ]
